@@ -1,6 +1,6 @@
 Using maps and archival data, the Deptford Creek hack team will work towards identifying the built environment and exploring the associated sounds that might make up an Early-Modern Deptford soundscape.  My interests are for 1669, but other hack members might be interested in earlier and later periods, and exploring the changing environment over time could be very interesting.
 
-You might be wondering why a Canadian archaeologist and museum curator is interested in 1669 Deptford!  As Curator of the Hudson's Bay Company collection, I oversea a large collection of artifacts from the Company's history, including a full-size replica of _Nonsuch _ketch. 
+You might be wondering why a Canadian archaeologist and museum curator is interested in 1669 Deptford!  As Curator of the Hudson's Bay Company collection, I oversee a large collection of artifacts from the Company's history, including a full-size replica of _Nonsuch _ketch. 
 
 To briefly summarize the history, _Nonsuch _departed Deptford in 1668 for Hudson Bay in search of a northern route for the fur trade (the French had the Gulf of St. Lawrence secured).  It returned (to Deptford? it's not quite known) the following year loaded with furs and proved the success of a northern route, which lead to the creation of the Hudson's Bay Company (HBC) in 1670.  
 
